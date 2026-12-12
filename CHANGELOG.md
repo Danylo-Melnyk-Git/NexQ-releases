@@ -1,3 +1,10 @@
+# [2.55.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.54.0...v2.55.0) (2026-12-12)
+
+
+### Features
+
+* **stt:** Parakeet and other ONNX engines always share one model (NQ:Q-028) ([f4ec8c5](https://github.com/Danylo-Melnyk-Git/NexQ/commit/f4ec8c5961a503eb4fff6c4f390018b212ce0db3))
+* **stt:** Whisper final line runs the full window, interim passes stay short (NQ:Q-027) ([d880304](https://github.com/Danylo-Melnyk-Git/NexQ/commit/d88030441d806cb98ab73b12a4ababf715370512))
 # [2.54.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.53.0...v2.54.0) (2026-12-12)
 
 
