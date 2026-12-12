@@ -1,3 +1,9 @@
+# [2.54.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.53.0...v2.54.0) (2026-12-12)
+
+
+### Features
+
+* **llm:** Anthropic fast mode (speed: "fast") without a proxy ([70948fb](https://github.com/Danylo-Melnyk-Git/NexQ/commit/70948fba4cbc051ceaf90ce59737cb645492b4dc))
 # [2.53.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.52.0...v2.53.0) (2026-12-12)
 
 
