@@ -1,3 +1,14 @@
+# [2.56.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.55.0...v2.56.0) (2026-12-13)
+
+
+### Bug Fixes
+
+* **llm:** Ollama answers capped requests without reasoning first ([e8f7080](https://github.com/Danylo-Melnyk-Git/NexQ/commit/e8f70807dc7580f1e04c7167f0fe453b5265d2d1))
+
+
+### Features
+
+* **linux:** working Linux x86_64 build (.deb, .rpm, AppImage) ([0dee7b3](https://github.com/Danylo-Melnyk-Git/NexQ/commit/0dee7b3be51123eee26cdd00b477186ac576201b))
 # [2.55.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.54.0...v2.55.0) (2026-12-12)
 
 
