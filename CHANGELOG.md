@@ -1,3 +1,10 @@
+## [2.56.1](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.56.0...v2.56.1) (2026-12-13)
+
+
+### Features
+
+* **llm:** Anthropic fast mode asks for low effort; prompt cache and warm connection (NQ:D-060) ([64d1499](https://github.com/Danylo-Melnyk-Git/NexQ/commit/64d14994f261b1411535fde37004062decf77a19))
+* **settings:** Essentials section with the most-changed settings in one place (NQ:D-061) ([aa1d5b6](https://github.com/Danylo-Melnyk-Git/NexQ/commit/aa1d5b66902ec9f7981725940ea97700de1c7c89))
 # [2.56.0](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.55.0...v2.56.0) (2026-12-13)
 
 
