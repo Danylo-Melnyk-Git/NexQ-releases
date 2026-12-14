@@ -1,3 +1,15 @@
+## [2.56.3](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.56.2...v2.56.3) (2026-12-14)
+
+
+### Features
+
+* **settings:** one place to pick the model, leaner tabs, guided local setup ([1cd62a8](https://github.com/Danylo-Melnyk-Git/NexQ/commit/1cd62a8025719acb06c82d607697d58f74b77655))
+## [2.56.2](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.56.1...v2.56.2) (2026-12-14)
+
+
+### Features
+
+* **openspec:** draft an OpenSpec change from a finished meeting, off by default (NQ:D-062) ([770c8f3](https://github.com/Danylo-Melnyk-Git/NexQ/commit/770c8f3a716d5d177e519b509dc0bc09b0ce7c67))
 ## [2.56.1](https://github.com/Danylo-Melnyk-Git/NexQ/compare/v2.56.0...v2.56.1) (2026-12-13)
 
 
